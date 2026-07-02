@@ -5,16 +5,18 @@ Two modes share the same scoring engine and category structure — only the
 Market Standing category swaps its underlying metrics, since public
 companies have market data and small businesses don't.
 
-
-Final Score
-
 Final Score = 0.30 × Profitability
             + 0.20 × Liquidity
             + 0.25 × Growth
             + 0.15 × Leverage
             + 0.10 × Market Standing
 
-CategoryWeightProfitability30%Growth25%Liquidity20%Leverage15%Market Standing10%
+Category Weight
+Profitability 30%
+Growth 25%
+Liquidity 20%
+Leverage 15%
+Market Standing 10%
 
 
 Category Breakdown
@@ -71,11 +73,6 @@ Market Standing = 0.70 × Market Cap Score + 0.30 × Stock Volatility Score
 Small business:
 
 Market Standing = 0.50 × Customer Retention Score + 0.50 × Repeat-Business Rate Score
-
-
-Full Metric List
-
-CategoryPublic Company MetricsSmall Business MetricsProfitabilityNet margin, Gross marginNet margin, Gross marginLiquidityCurrent ratio, Quick ratioCurrent ratio, Quick ratioGrowthRevenue growth YoY, Earnings growth YoYRevenue growth YoYLeverageDebt-to-equity, Interest coverage ratioDebt-to-equity, Interest coverage ratioMarket StandingMarket cap, Stock volatilityCustomer retention rate, Repeat-business rate
 
 
 Design Notes
