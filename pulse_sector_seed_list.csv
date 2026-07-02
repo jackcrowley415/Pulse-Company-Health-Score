@@ -1,0 +1,166 @@
+ticker,company_name,sector
+AAPL,Apple Inc.,Technology
+MSFT,Microsoft Corporation,Technology
+NVDA,NVIDIA Corporation,Technology
+ADBE,Adobe Inc.,Technology
+CRM,Salesforce Inc.,Technology
+ORCL,Oracle Corporation,Technology
+INTC,Intel Corporation,Technology
+CSCO,Cisco Systems Inc.,Technology
+IBM,International Business Machines,Technology
+AVGO,Broadcom Inc.,Technology
+TXN,Texas Instruments,Technology
+QCOM,Qualcomm Inc.,Technology
+NOW,ServiceNow Inc.,Technology
+INTU,Intuit Inc.,Technology
+ACN,Accenture plc,Technology
+JNJ,Johnson & Johnson,Health Care
+UNH,UnitedHealth Group,Health Care
+PFE,Pfizer Inc.,Health Care
+LLY,Eli Lilly and Company,Health Care
+ABBV,AbbVie Inc.,Health Care
+MRK,Merck & Co.,Health Care
+TMO,Thermo Fisher Scientific,Health Care
+ABT,Abbott Laboratories,Health Care
+BMY,Bristol-Myers Squibb,Health Care
+AMGN,Amgen Inc.,Health Care
+GILD,Gilead Sciences,Health Care
+MDT,Medtronic plc,Health Care
+CVS,CVS Health Corporation,Health Care
+CI,The Cigna Group,Health Care
+DHR,Danaher Corporation,Health Care
+JPM,JPMorgan Chase & Co.,Financials
+BAC,Bank of America Corp,Financials
+WFC,Wells Fargo & Company,Financials
+GS,Goldman Sachs Group,Financials
+MS,Morgan Stanley,Financials
+C,Citigroup Inc.,Financials
+BLK,BlackRock Inc.,Financials
+AXP,American Express Company,Financials
+V,Visa Inc.,Financials
+MA,Mastercard Inc.,Financials
+SCHW,Charles Schwab Corporation,Financials
+USB,U.S. Bancorp,Financials
+PNC,PNC Financial Services,Financials
+MET,MetLife Inc.,Financials
+BRK-B,Berkshire Hathaway Inc.,Financials
+AMZN,Amazon.com Inc.,Consumer Discretionary
+TSLA,Tesla Inc.,Consumer Discretionary
+HD,Home Depot Inc.,Consumer Discretionary
+MCD,McDonald's Corporation,Consumer Discretionary
+NKE,Nike Inc.,Consumer Discretionary
+SBUX,Starbucks Corporation,Consumer Discretionary
+LOW,Lowe's Companies,Consumer Discretionary
+BKNG,Booking Holdings,Consumer Discretionary
+TJX,TJX Companies,Consumer Discretionary
+TGT,Target Corporation,Consumer Discretionary
+MAR,Marriott International,Consumer Discretionary
+GM,General Motors Company,Consumer Discretionary
+F,Ford Motor Company,Consumer Discretionary
+CMG,Chipotle Mexican Grill,Consumer Discretionary
+ROST,Ross Stores Inc.,Consumer Discretionary
+PG,Procter & Gamble Co.,Consumer Staples
+KO,Coca-Cola Company,Consumer Staples
+PEP,PepsiCo Inc.,Consumer Staples
+WMT,Walmart Inc.,Consumer Staples
+COST,Costco Wholesale Corp,Consumer Staples
+PM,Philip Morris International,Consumer Staples
+MDLZ,Mondelez International,Consumer Staples
+CL,Colgate-Palmolive Company,Consumer Staples
+KMB,Kimberly-Clark Corporation,Consumer Staples
+GIS,General Mills Inc.,Consumer Staples
+MO,Altria Group Inc.,Consumer Staples
+KR,Kroger Co.,Consumer Staples
+HSY,Hershey Company,Consumer Staples
+CLX,Clorox Company,Consumer Staples
+CHD,Church & Dwight Co.,Consumer Staples
+XOM,Exxon Mobil Corporation,Energy
+CVX,Chevron Corporation,Energy
+COP,ConocoPhillips,Energy
+SLB,Schlumberger (SLB),Energy
+EOG,EOG Resources Inc.,Energy
+MPC,Marathon Petroleum Corp,Energy
+PSX,Phillips 66,Energy
+VLO,Valero Energy Corp,Energy
+OXY,Occidental Petroleum,Energy
+WMB,Williams Companies,Energy
+KMI,Kinder Morgan Inc.,Energy
+BKR,Baker Hughes Company,Energy
+HAL,Halliburton Company,Energy
+DVN,Devon Energy Corporation,Energy
+HES,Hess Corporation,Energy
+BA,Boeing Company,Industrials
+CAT,Caterpillar Inc.,Industrials
+HON,Honeywell International,Industrials
+UNP,Union Pacific Corporation,Industrials
+RTX,RTX Corporation,Industrials
+LMT,Lockheed Martin Corp,Industrials
+DE,Deere & Company,Industrials
+GE,General Electric Company,Industrials
+MMM,3M Company,Industrials
+UPS,United Parcel Service,Industrials
+FDX,FedEx Corporation,Industrials
+NOC,Northrop Grumman Corp,Industrials
+EMR,Emerson Electric Co.,Industrials
+ITW,Illinois Tool Works,Industrials
+PH,Parker Hannifin Corp,Industrials
+LIN,Linde plc,Materials
+APD,Air Products and Chemicals,Materials
+SHW,Sherwin-Williams Company,Materials
+ECL,Ecolab Inc.,Materials
+FCX,Freeport-McMoRan Inc.,Materials
+NEM,Newmont Corporation,Materials
+DOW,Dow Inc.,Materials
+DD,DuPont de Nemours Inc.,Materials
+NUE,Nucor Corporation,Materials
+PPG,PPG Industries Inc.,Materials
+IP,International Paper Co.,Materials
+CTVA,Corteva Inc.,Materials
+ALB,Albemarle Corporation,Materials
+MOS,Mosaic Company,Materials
+BALL,Ball Corporation,Materials
+NEE,NextEra Energy Inc.,Utilities
+DUK,Duke Energy Corporation,Utilities
+SO,Southern Company,Utilities
+D,Dominion Energy Inc.,Utilities
+AEP,American Electric Power,Utilities
+EXC,Exelon Corporation,Utilities
+SRE,Sempra,Utilities
+PEG,Public Service Enterprise Group,Utilities
+XEL,Xcel Energy Inc.,Utilities
+ED,Consolidated Edison Inc.,Utilities
+WEC,WEC Energy Group,Utilities
+ETR,Entergy Corporation,Utilities
+EIX,Edison International,Utilities
+AEE,Ameren Corporation,Utilities
+CNP,CenterPoint Energy,Utilities
+PLD,Prologis Inc.,Real Estate
+AMT,American Tower Corp,Real Estate
+EQIX,Equinix Inc.,Real Estate
+SPG,Simon Property Group,Real Estate
+PSA,Public Storage,Real Estate
+CCI,Crown Castle Inc.,Real Estate
+O,Realty Income Corporation,Real Estate
+DLR,Digital Realty Trust,Real Estate
+WELL,Welltower Inc.,Real Estate
+AVB,AvalonBay Communities,Real Estate
+EQR,Equity Residential,Real Estate
+IRM,Iron Mountain Inc.,Real Estate
+EXR,Extra Space Storage,Real Estate
+VTR,Ventas Inc.,Real Estate
+HST,Host Hotels & Resorts,Real Estate
+GOOGL,Alphabet Inc.,Communication Services
+META,Meta Platforms Inc.,Communication Services
+NFLX,Netflix Inc.,Communication Services
+DIS,Walt Disney Company,Communication Services
+CMCSA,Comcast Corporation,Communication Services
+VZ,Verizon Communications,Communication Services
+T,AT&T Inc.,Communication Services
+TMUS,T-Mobile US Inc.,Communication Services
+CHTR,Charter Communications,Communication Services
+EA,Electronic Arts Inc.,Communication Services
+WBD,Warner Bros. Discovery,Communication Services
+TTWO,Take-Two Interactive,Communication Services
+OMC,Omnicom Group Inc.,Communication Services
+NWSA,News Corporation,Communication Services
+LYV,Live Nation Entertainment,Communication Services
